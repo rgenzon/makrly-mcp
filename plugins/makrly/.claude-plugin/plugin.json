@@ -1,0 +1,10 @@
+{
+  "name": "makrly",
+  "version": "1.0.0",
+  "description": "Turn merged pull requests into customer-ready changelog updates, keep your Help Center current, and triage ideas and support tickets with Makrly.",
+  "author": { "name": "Makrly", "email": "hello@makrly.com", "url": "https://www.makrly.com" },
+  "homepage": "https://www.makrly.com/developers/mcp",
+  "repository": "https://github.com/rgenzon/makrly-mcp",
+  "license": "MIT",
+  "keywords": ["changelog", "release-notes", "github", "help-center", "product-updates", "roadmap"]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "makrly": { "type": "http", "url": "https://www.makrly.com/api/mcp" }
+  }
+}

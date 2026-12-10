@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.makrly/makrly",
+  "title": "Makrly",
+  "description": "Draft changelog entries from GitHub and propose Help Center updates for review.",
+  "websiteUrl": "https://www.makrly.com/developers/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.makrly.com/api/mcp"
+    }
+  ]
+}

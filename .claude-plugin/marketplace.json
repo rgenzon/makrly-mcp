@@ -1,0 +1,14 @@
+{
+  "name": "makrly",
+  "owner": { "name": "Makrly", "email": "hello@makrly.com" },
+  "metadata": { "description": "Makrly for Claude: turn merged pull requests into customer-ready changelog updates." },
+  "plugins": [
+    {
+      "name": "makrly",
+      "source": "./plugins/makrly",
+      "description": "Connect Makrly and let Claude draft changelog entries from your GitHub work, keep your Help Center current, and triage feedback and tickets.",
+      "category": "productivity",
+      "homepage": "https://www.makrly.com/developers/mcp"
+    }
+  ]
+}
