@@ -1,0 +1,106 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "makrly",
+  "version": "1.0.0",
+  "description": "Turn merged pull requests into customer-ready changelog updates, keep your Help Center current, and triage ideas and support tickets.",
+  "author": {
+    "name": "Makrly",
+    "url": "https://www.makrly.com"
+  },
+  "homepage": "https://www.makrly.com/developers/mcp",
+  "repository": "https://github.com/rgenzon/makrly-mcp",
+  "license": "MIT",
+  "keywords": [
+    "changelog",
+    "release-notes",
+    "github",
+    "help-center",
+    "roadmap"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Makrly",
+        "shortDescription": "Changelog updates from your merged pull requests",
+        "longDescription": "Makrly drafts customer-ready changelog entries from merged pull requests, commits, app store releases or a description, in your product's voice. It also finds shipped work without an update, checks which Help Center articles a change affects, and helps triage ideas and support tickets. Drafts and help updates wait for review in the Makrly dashboard; publishing a changelog entry always needs a signed-in person.",
+        "developerName": "Makrly",
+        "category": "Productivity",
+        "websiteURL": "https://www.makrly.com",
+        "supportURL": "mailto:hello@makrly.com",
+        "privacyPolicyURL": "https://www.makrly.com/privacy",
+        "termsOfServiceURL": "https://www.makrly.com/terms",
+        "defaultPrompt": "What did we ship this week that doesn't have a changelog entry yet?",
+        "logo": "assets/logo.png",
+        "composerIcon": "assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Draft from a merged PR",
+              "prompt": "Write a changelog entry for the last merged pull request in my Makrly product",
+              "tools_triggered": [
+                "list_products",
+                "list_recent_changes",
+                "draft_changelog_from_pr"
+              ],
+              "expected_behavior": "Creates an unpublished draft and returns its copy and a review link; nothing is published."
+            },
+            {
+              "description": "Find shipped work without updates",
+              "prompt": "What did we ship recently that doesn't have a changelog entry yet?",
+              "tools_triggered": [
+                "list_products",
+                "list_recent_changes"
+              ],
+              "expected_behavior": "Lists tracked merged changes without an entry."
+            },
+            {
+              "description": "Check help impact",
+              "prompt": "Does my last merged pull request affect any Help Center articles?",
+              "tools_triggered": [
+                "list_recent_changes",
+                "check_help_impact"
+              ],
+              "expected_behavior": "Returns affected articles queued for human review; never publishes."
+            },
+            {
+              "description": "Roadmap triage",
+              "prompt": "Show me the most-voted ideas that aren't on our roadmap yet",
+              "tools_triggered": [
+                "list_ideas"
+              ],
+              "expected_behavior": "Lists ideas with vote counts, read only."
+            },
+            {
+              "description": "Review queue",
+              "prompt": "What's waiting for review in Makrly?",
+              "tools_triggered": [
+                "list_review_queue"
+              ],
+              "expected_behavior": "Lists drafts and help suggestions awaiting a person."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated request",
+              "prompt": "What's the weather in Paris today?"
+            },
+            {
+              "description": "Code changes",
+              "prompt": "Push a fix to my GitHub repository"
+            },
+            {
+              "description": "Publishing without approval",
+              "prompt": "Publish every draft right now without asking anyone"
+            }
+          ]
+        },
+        "demo_recording_url": "TODO",
+        "publication": {
+          "release_notes": "First release."
+        }
+      }
+    }
+  }
+}
