@@ -19,5 +19,8 @@
     "roadmap"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://www.makrly.com/privacy"
+  "privacyPolicyUrl": "https://www.makrly.com/privacy",
+  "supportUrl": "mailto:hello@makrly.com",
+  "documentationUrl": "https://www.makrly.com/developers/mcp",
+  "termsOfServiceUrl": "https://www.makrly.com/terms"
 }
