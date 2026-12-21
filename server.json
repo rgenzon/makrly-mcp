@@ -4,7 +4,23 @@
   "title": "Makrly",
   "description": "Draft changelog entries from GitHub and propose Help Center updates for review.",
   "websiteUrl": "https://www.makrly.com/developers/mcp",
-  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/rgenzon/makrly-mcp",
+    "source": "github"
+  },
+  "version": "1.0.2",
+  "icons": [
+    {
+      "src": "https://www.makrly.com/makrly-icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://www.makrly.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
