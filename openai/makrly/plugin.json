@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "makrly",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Draft and publish changelogs, update help articles, manage feedback and send support replies with Makrly. Available actions depend on your access.",
   "author": {
     "name": "Makrly",

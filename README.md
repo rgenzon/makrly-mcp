@@ -18,7 +18,7 @@ Connect Makrly to Claude, ChatGPT, Cursor or any MCP client. Your agent can draf
 | ChatGPT | Settings → Apps → Developer mode → Create → paste the server URL |
 | Cursor / VS Code | Add an HTTP MCP server with the server URL |
 
-Choose the products to share in Makrly. Review the included permissions and check any optional ones you need. Publishing, public idea changes, customer replies, settings, automation, domain changes and team management have separate opt-ins when requested. To review or revoke a connection, open Dashboard → Settings → Agents and API.
+Choose the products to share in Makrly. Review the included permissions and check any optional ones you need. Publishing, public idea changes, customer replies, store management, settings, automation, domain changes and team management have separate opt-ins when requested. To review or revoke a connection, open Dashboard → Settings → Agents and API.
 
 ## Example prompts
 
@@ -31,8 +31,9 @@ Choose the products to share in Makrly. Review the included permissions and chec
 
 Your client, role, product settings and granted permissions determine which actions are available. Some writes take effect on the first call. These include saving drafts, adding internal notes, updating tickets and queuing AI work. A queued job can use your plan’s allowance. Follow its review link for results.
 
-- **Publish updates.** Dashboard mode leaves publication to a person in Makrly. Chat mode uses a preview and confirmation. Unattended mode can publish or schedule eligible changelog entries, edit live content and approve eligible Help suggestions in one call, including batches. Owner-only Help decisions stay in the dashboard.
-- **Contact customers.** Public idea edits, comments and match decisions require a matching preview. Marking an idea shipped can notify voters, add comments or trigger follow-up emails. Ticket replies go to Inbox for approval or require a matching preview and ticket number for direct email.
+- **Publish updates.** Dashboard mode leaves publication to a person in Makrly. Chat mode uses a preview and confirmation. Unattended mode can publish or schedule eligible changelog entries, edit live content and approve eligible Help suggestions in one call, including batches. Owner-only Help decisions stay in the dashboard. Publishing can also close linked ideas and trigger notifications.
+- **Contact customers.** Public idea edits, comments and match decisions require a matching preview. Marking an idea shipped can notify confirmed idea subscribers, add comments or trigger follow-up emails. Ticket replies go to Inbox for approval or require a matching preview and ticket number for direct email.
+- **Manage store releases.** Reporting a release can queue a draft or send a webhook. Linking a store can enable automated publishing. Reports and disconnections that affect live or scheduled updates require publishing permission and a current preview. Removing the last download link can withdraw an automatic or scheduled update.
 - **Delete content.** Confirm the preview to discard a draft or remove content such as published updates, Help articles, ideas or feedback. Some deletions are permanent.
 - **Manage settings and access.** Additional tools manage domains, email senders, automations, webhooks and team access. A confirmed webhook test sends a real POST. Invitations send email. Removing a member revokes that person’s product access. Automations can publish or email customers later.
 

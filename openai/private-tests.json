@@ -50,6 +50,6 @@
     }
   },
   "publication": {
-    "release_notes": "Updated permission choices and previews for public idea changes, ticket replies and webhook tests. Added merge status for tracked pull requests and clarified when work is queued for review."
+    "release_notes": "Review links select the requested update. Store managers must approve changes to linked live or scheduled entries. Publishing previews explain when linked ideas can trigger customer notifications."
   }
 }

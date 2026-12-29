@@ -1,1 +1,9 @@
-{ "mcpServers": { "makrly": { "type": "http", "url": "https://www.makrly.com/api/mcp" } } }
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "makrly": {
+      "type": "streamable-http",
+      "url": "https://www.makrly.com/api/mcp"
+    }
+  }
+}
