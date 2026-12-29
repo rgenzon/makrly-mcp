@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.makrly/makrly",
   "title": "Makrly",
-  "description": "Draft changelog entries from GitHub and propose Help Center updates for review.",
+  "description": "Draft and publish changelogs, update help docs, manage feedback and send customer replies.",
   "websiteUrl": "https://www.makrly.com/developers/mcp",
   "repository": {
     "url": "https://github.com/rgenzon/makrly-mcp",
     "source": "github"
   },
-  "version": "1.0.3",
+  "version": "1.0.4",
   "icons": [
     {
       "src": "https://www.makrly.com/makrly-icon.svg?v=1.0.3",
