@@ -18,7 +18,7 @@ Connect Makrly to Claude, ChatGPT, Cursor or any MCP client. Your agent can draf
 | ChatGPT | Settings → Apps → Developer mode → Create → paste the server URL |
 | Cursor / VS Code | Add an HTTP MCP server with the server URL |
 
-You approve the connection in Makrly and choose which products it may use. Revoke it anytime in Dashboard → Settings → Agents and API.
+Choose the products to share in Makrly. Review the included permissions and check any optional ones you need. Publishing, public idea changes, customer replies, settings, automation, domain changes and team management have separate opt-ins when requested. To review or revoke a connection, open Dashboard → Settings → Agents and API.
 
 ## Example prompts
 
@@ -29,12 +29,12 @@ You approve the connection in Makrly and choose which products it may use. Revok
 
 ## What the connection can change
 
-The actions available depend on your client, product, role and granted permissions.
+Your client, role, product settings and granted permissions determine which actions are available. Some writes take effect on the first call. These include saving drafts, adding internal notes, updating tickets and queuing AI work. A queued job can use your plan’s allowance. Follow its review link for results.
 
-- **Publish updates.** Makrly can publish or schedule changelog entries and publish Help Center changes. Dashboard mode requires dashboard approval. Chat mode asks for confirmation after a preview. Unattended mode can publish eligible changes without a separate approval.
-- **Contact customers.** The tools can post public comments, update the roadmap, notify voters, send release follow-ups and reply to support tickets. Depending on your settings, a ticket reply waits for Inbox approval or can be sent after confirming the ticket number.
-- **Delete content.** The tools can discard unpublished drafts and delete changelog entries, help articles, ideas, comments and feedback. Review the deletion preview before confirming.
-- **Change settings or access.** Additional permissions allow the tools to configure product settings, domains and webhooks, send test requests, invite teammates, revoke invitations or remove members and their product credentials.
+- **Publish updates.** Dashboard mode leaves publication to a person in Makrly. Chat mode uses a preview and confirmation. Unattended mode can publish or schedule eligible changelog entries, edit live content and approve eligible Help suggestions in one call, including batches. Owner-only Help decisions stay in the dashboard.
+- **Contact customers.** Public idea edits, comments and match decisions require a matching preview. Marking an idea shipped can notify voters, add comments or trigger follow-up emails. Ticket replies go to Inbox for approval or require a matching preview and ticket number for direct email.
+- **Delete content.** Confirm the preview to discard a draft or remove content such as published updates, Help articles, ideas or feedback. Some deletions are permanent.
+- **Manage settings and access.** Additional tools manage domains, email senders, automations, webhooks and team access. A confirmed webhook test sends a real POST. Invitations send email. Removing a member revokes that person’s product access. Automations can publish or email customers later.
 
 See the [full list of tools and permissions](https://www.makrly.com/developers/mcp) for changelogs, Help Center articles, ideas, roadmaps, store releases and support tickets.
 

@@ -6,7 +6,7 @@
     {
       "name": "makrly",
       "source": "./plugins/makrly",
-      "description": "Connect Makrly and let Claude draft changelog entries from your GitHub work, keep your Help Center current, and triage feedback and tickets.",
+      "description": "Draft and publish changelogs, update help articles, manage feedback and send support replies with Makrly. Available actions depend on your access.",
       "category": "productivity",
       "homepage": "https://www.makrly.com/developers/mcp"
     }

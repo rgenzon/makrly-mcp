@@ -1,6 +1,6 @@
 {
   "name": "makrly",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Draft and publish changelogs, update help articles, manage feedback and send support replies with Makrly. Available actions depend on your access.",
   "author": {
     "name": "Makrly",
