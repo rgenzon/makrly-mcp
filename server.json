@@ -8,15 +8,15 @@
     "url": "https://github.com/rgenzon/makrly-mcp",
     "source": "github"
   },
-  "version": "1.0.2",
+  "version": "1.0.3",
   "icons": [
     {
-      "src": "https://www.makrly.com/makrly-icon.svg",
+      "src": "https://www.makrly.com/makrly-icon.svg?v=1.0.3",
       "mimeType": "image/svg+xml",
       "sizes": ["any"]
     },
     {
-      "src": "https://www.makrly.com/logo.png",
+      "src": "https://www.makrly.com/logo.png?v=1.0.3",
       "mimeType": "image/png",
       "sizes": ["512x512"]
     }

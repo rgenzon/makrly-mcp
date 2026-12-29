@@ -1,6 +1,6 @@
 {
   "name": "makrly",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn merged pull requests into customer-ready changelog updates, keep your Help Center current, and triage ideas and support tickets with Makrly.",
   "author": {
     "name": "Makrly",

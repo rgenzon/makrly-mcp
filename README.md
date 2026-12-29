@@ -2,7 +2,9 @@
 
 # Makrly MCP server
 
-Your team ships. Makrly tells your customers. Connect Makrly to Claude, ChatGPT, Cursor or any MCP client, and your agent can turn merged pull requests into customer-ready changelog entries, check which Help Center articles a change affects, and triage product ideas and support tickets. Every draft waits for a person to approve it.
+**You ship. Makrly follows through.**
+
+Connect Makrly to Claude, ChatGPT, Cursor or any MCP client. Your agent can draft a changelog entry from merged pull requests, flag Help Center articles that need an update, and triage ideas and support tickets.
 
 **Server URL:** `https://www.makrly.com/api/mcp` (streamable HTTP, OAuth 2.1 with dynamic client registration)
 
@@ -27,7 +29,7 @@ You approve the connection in Makrly and choose which products it may use. Revok
 
 ## Tools
 
-33 tools across changelog drafting, Help Center review, ideas and roadmap, store releases and support tickets. Full list and permissions: https://www.makrly.com/developers/mcp
+See the [full list of tools and permissions](https://www.makrly.com/developers/mcp) for changelogs, Help Center articles, ideas, roadmaps, store releases and support tickets.
 
 ## Skill
 
