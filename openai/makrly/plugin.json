@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "makrly",
-  "version": "1.0.1",
-  "description": "Turn merged pull requests into customer-ready changelog updates, keep your Help Center current, and triage ideas and support tickets.",
+  "version": "1.0.2",
+  "description": "Draft and publish changelogs, update help articles, manage feedback and send support replies with Makrly. Available actions depend on your access.",
   "author": {
     "name": "Makrly",
     "url": "https://www.makrly.com"
@@ -22,7 +22,7 @@
       "interface": {
         "displayName": "Makrly",
         "shortDescription": "Changelog updates from your merged pull requests",
-        "longDescription": "Makrly drafts customer-ready changelog entries from merged pull requests, commits, app store releases or a description, in your product's voice. It also finds shipped work without an update, checks which Help Center articles a change affects, and helps triage ideas and support tickets. Drafts and help updates wait for review in the Makrly dashboard; publishing a changelog entry always needs a signed-in person.",
+        "longDescription": "Makrly drafts changelogs from GitHub changes, finds help articles to update and tracks customer feedback. With permission, it can publish or schedule updates, delete drafts, post public comments, notify voters and send support replies. Eligible updates can go live without separate approval in Unattended mode. Other publishing modes require dashboard or chat approval. Reply approval depends on the team’s Inbox settings.",
         "developerName": "Makrly",
         "category": "Productivity",
         "websiteURL": "https://www.makrly.com",
@@ -99,7 +99,7 @@
         },
         "demo_recording_url": "https://www.makrly.com/demo/chatgpt.mp4",
         "publication": {
-          "release_notes": "Updated the Makrly logo and added a dark mode icon for the composer."
+          "release_notes": "Updated the Makrly icon and both composer themes. Clarified when the connector can publish updates, delete drafts and send replies."
         }
       }
     }

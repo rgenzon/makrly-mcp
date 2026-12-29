@@ -27,7 +27,14 @@ You approve the connection in Makrly and choose which products it may use. Revok
 - "Does yesterday's billing change affect any help articles?"
 - "Show me the most-voted ideas that aren't on the roadmap."
 
-## Tools
+## What the connection can change
+
+The actions available depend on your client, product, role and granted permissions.
+
+- **Publish updates.** Makrly can publish or schedule changelog entries and publish Help Center changes. Dashboard mode requires dashboard approval. Chat mode asks for confirmation after a preview. Unattended mode can publish eligible changes without a separate approval.
+- **Contact customers.** The tools can post public comments, update the roadmap, notify voters, send release follow-ups and reply to support tickets. Depending on your settings, a ticket reply waits for Inbox approval or can be sent after confirming the ticket number.
+- **Delete content.** The tools can discard unpublished drafts and delete changelog entries, help articles, ideas, comments and feedback. Review the deletion preview before confirming.
+- **Change settings or access.** Additional permissions allow the tools to configure product settings, domains and webhooks, send test requests, invite teammates, revoke invitations or remove members and their product credentials.
 
 See the [full list of tools and permissions](https://www.makrly.com/developers/mcp) for changelogs, Help Center articles, ideas, roadmaps, store releases and support tickets.
 
