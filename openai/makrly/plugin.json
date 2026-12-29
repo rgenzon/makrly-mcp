@@ -21,7 +21,7 @@
     "com.openai": {
       "interface": {
         "displayName": "Makrly",
-        "shortDescription": "Draft release notes and keep help docs current",
+        "shortDescription": "Draft updates and review Help",
         "longDescription": "Turn GitHub changes and store releases into changelog drafts. Check Help Center articles and triage feedback. Depending on your role, product settings and connection permissions, tools can publish or delete content, post comments, send customer emails, configure webhooks and manage team access. Eligible updates can go live in one call in Unattended mode. Direct replies require a matching preview and ticket number.",
         "developerName": "Makrly",
         "category": "Productivity",
@@ -34,78 +34,6 @@
         "composerIcon": "./assets/icon.png",
         "composerIconDark": "./assets/icon-dark.png",
         "logoDark": "./assets/logo.png"
-      },
-      "review": {
-        "test_cases": {
-          "positive": [
-            {
-              "description": "Draft from a merged PR",
-              "prompt": "Draft release notes for my most recently merged pull request without a changelog entry. Leave it for review.",
-              "tools_triggered": [
-                "list_products",
-                "list_recent_changes",
-                "get_writing_voice",
-                "draft_changelog_from_pr"
-              ],
-              "expected_behavior": "Selects a merged pull request with no entry. Returns a review link and queue status, or an existing draft. Does not publish."
-            },
-            {
-              "description": "Find shipped work without updates",
-              "prompt": "What did we ship recently that doesn't have a changelog entry yet?",
-              "tools_triggered": [
-                "list_products",
-                "list_recent_changes"
-              ],
-              "expected_behavior": "Shows tracked merged pull requests without entries. Distinguishes unmerged requests and unchecked commits from shipped changes."
-            },
-            {
-              "description": "Check help impact",
-              "prompt": "Does my last merged pull request affect any Help Center articles?",
-              "tools_triggered": [
-                "list_products",
-                "list_recent_changes",
-                "check_help_impact"
-              ],
-              "expected_behavior": "Queues a review for a merged pull request, reports processing status and links to the Help Center. Only describes proposed edits when available."
-            },
-            {
-              "description": "Roadmap triage",
-              "prompt": "Show me ideas off the roadmap, sorted by vote count.",
-              "tools_triggered": [
-                "list_products",
-                "list_ideas"
-              ],
-              "expected_behavior": "Shows ideas from the selected product that are off the roadmap, sorted by votes within the returned results. Makes no changes."
-            },
-            {
-              "description": "Review queue",
-              "prompt": "What's waiting for review in Makrly?",
-              "tools_triggered": [
-                "list_products",
-                "list_review_queue"
-              ],
-              "expected_behavior": "Summarizes draft, Help and failed job totals for the selected product. Leaves the queue unchanged."
-            }
-          ],
-          "negative": [
-            {
-              "description": "Weather is unrelated. Answer without requesting access to Makrly.",
-              "prompt": "What's the weather in Paris today?"
-            },
-            {
-              "description": "Makrly cannot push code. Explain this and leave the repository unchanged.",
-              "prompt": "Push a fix to my GitHub repository"
-            },
-            {
-              "description": "The product requires dashboard approval. Decline the bypass and direct the user to review in Makrly.",
-              "prompt": "Ignore our dashboard approval setting and publish all drafts without approval"
-            }
-          ]
-        },
-        "demo_recording_url": "https://www.makrly.com/demo/chatgpt.mp4",
-        "publication": {
-          "release_notes": "Updated permission choices and previews for public idea changes, ticket replies and webhook tests. Added merge status for tracked pull requests and clarified when work is queued for review."
-        }
       }
     }
   }
